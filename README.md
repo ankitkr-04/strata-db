@@ -14,8 +14,8 @@ StrataDB is a systems-focused database engine project built in modern C++ with e
 | 0 | Foundation | Completed | Build system, toolchain, strict warnings, and GoogleTest integration are in place. |
 | 1 | Configuration and Concurrency | Completed | YAML-oriented configuration model with copy-and-publish mutable state plus epoch-based read safety. |
 | 2 | Memory Subsystem | Completed | NUMA-aware Arena plus thread-local allocation buffers (TLAB) implemented and tested. |
-| 3 | Lock-Free MemTable | In Progress | Skip-list memtable and node encoding are implemented with concurrent tests; flush integration and full phase completion remain in progress. |
-| 4 | Durability (WAL) | In Progress | WAL block layout and WAL staging path are implemented; flush orchestration and durability validation are still in progress. |
+| 3 | Lock-Free MemTable | Completed | Skip-list memtable and node encoding are implemented with concurrent tests; flush integration and full phase completion are complete. |
+| 4 | Durability (WAL) | Completed | WAL block layout and WAL staging path are implemented; flush orchestration and durability validation are complete. |
 | 5 | Storage Layer (SSTables and io_uring) | Planned | Immutable on-disk tables, block cache, and asynchronous I/O path. |
 | 6 | Compaction | Planned | Background merge and tombstone cleanup to maintain read performance. |
 | 7 | Interface Layer | Planned | Native C++ API, C FFI for language bindings, optional Redis-protocol front door. |
