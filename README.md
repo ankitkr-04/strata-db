@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/banner.svg" width="100%" alt="StrataDB: an LSM-tree storage engine, built from the memory up. C++26, CMake, GoogleTest, Google Benchmark."></p>
+<p align="center"><picture><source media="(max-width: 767px)" srcset="docs/assets/banner-phone.svg"><img src="docs/assets/banner.svg" width="100%" alt="StrataDB: An LSM-tree storage engine, built from the memory up. C++26, CMake, GoogleTest, Google Benchmark."></picture></p>
 
 StrataDB is an embedded key-value storage engine, built from scratch in C++26. It follows the design behind LevelDB and RocksDB: writes go to a log and an in-memory table, and later move to sorted files on disk. I am building it from the bottom up, starting where mistakes are hardest to see: memory, concurrency and durability.
 
